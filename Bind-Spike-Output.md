@@ -13,6 +13,9 @@ Possible bind implementation:
   - Job 2 is needed so that we can get this data back out into the Kibosh broker
 * The example below, job 1 is producer and job 2 is consumer
 
+Assumptions:
+* ISV isn't willing to invest in a lot of custom code for bind
+
 Disadvantages of this approach
 * It's a crazy rube-golderberg machine
 * We have to ship and maintain an image to do job 2

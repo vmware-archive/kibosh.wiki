@@ -1,4 +1,4 @@
-Possible bind implementation:
+### Possible bind implementation
 * During provision call, the Helm chart is deployed
   - Create service instance (pods) &
   - Secrets are created in given namespace (For example: mysql root password.)
@@ -13,17 +13,19 @@ Possible bind implementation:
   - Job 2 is needed so that we can get this data back out into the Kibosh broker
 * The example below, job 1 is producer and job 2 is consumer
 
-Assumptions:
+#### Assumptions
 * ISV isn't willing to invest in a lot of custom code for bind
 
-Disadvantages of this approach
+#### Disadvantages of this approach
 * It's a crazy rube-golderberg machine
 * We have to ship and maintain an image to do job 2
 
-Advantages
+#### Advantages
 * Minimal work on service author side to implement (could just be a docker file with a commands)
 * We do a chunk of the work (dealing with k8s)
 * No complicated operator, can do it in just a bit o' shell
+
+#### Scratch code
 
 job_role.yml:
 ```

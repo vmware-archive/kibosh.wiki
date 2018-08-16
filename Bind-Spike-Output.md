@@ -19,6 +19,8 @@ Disadvantages of this approach
 
 Advantages
 * Minimal work on service author side to implement (could just be a docker file with a commands)
+* We do a chunk of the work (dealing with k8s)
+* No complicated operator, can do it in just a bit o' shell
 
 job_role.yml:
 ```
